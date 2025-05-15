@@ -2,4 +2,5 @@ Welcome to the CSSE4011_Project wiki!
 
 ## Hardware Architecture Block Diagram
 
-![Hardware architecture drawio](https://github.com/user-attachments/assets/aed8f6b9-aeb5-42db-817f-5c62821d1cc8)
+
+<img width="788" alt="Screenshot 2025-05-16 at 8 56 26 AM" src="https://github.com/user-attachments/assets/33298c45-c65c-471a-b02d-5ac1dd2f569e" />
