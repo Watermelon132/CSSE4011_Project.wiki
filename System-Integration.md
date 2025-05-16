@@ -1,0 +1,5 @@
+## Accelerometer 
+* The 3-axis accelerometer, LIS2DH12 embedded in the Nordic Thingy:52 continuously monitors user gestures by actively capturing acceleration data along the X, Y, and Z axes. The zephyr sensor API along with LISDH12 driver will be used to obtain the data. This raw acceleration data is formatted into a BLE packets, then wirelessly transmitted to the base node. The data is then filtered out using a machine learning model to classify if the motion is left/right and up/down swipes.
+
+## Ultrasonic sensor
+* The ultrasonic sensor is connected to an ST DISCO-IOT475 board positioned near the speaker and continuously measures the distance to detect the user's hand presence. Sensor measurements are acquired using the Zephyr Sensor API along with the HC-SR04 driver, which translates raw sensor readings into distance values expressed in meters. These values are converted to centimetres before being transmitted to the base node via BLE. Upon receiving this data, the base node evaluates whether the user’s hand is within a predefined range (10 to 20 cm) and accordingly flags the system to either pause or resume music playback.
