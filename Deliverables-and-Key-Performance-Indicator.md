@@ -18,7 +18,7 @@
 * Why it matters: Indicates how well the system sustains playback with stable logic and hardware.
 * Target: ≥ 99%
 
-User Satisfaction Score (1–5)
+### User Satisfaction Score (1–5)
 * Definition: Average rating from test users based on ease of use, responsiveness, and enjoyment (as determined by the members of the team).
 * Why it matters: Captures subjective performance that technical metrics miss.
 * Target: ≥ 4.5/5
