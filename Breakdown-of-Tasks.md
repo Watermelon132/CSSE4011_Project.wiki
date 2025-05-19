@@ -3,7 +3,7 @@
 * Create custom UI that interacts with the API (able to play, pause, and other commands)
 
 ## Base node
-### Speaker
+### Speaker (Arthur)
 * Connect with speaker and play locally stored songs
 * Connect to PC through USB and play streamed data through speaker
 ### Commands processing and relaying to PC
@@ -16,6 +16,7 @@
 * Implement ML to categorise movements
 > * Collect training data (50 data sets per movement)
 > * Test if model can correctly categorise 
+* Implement real-time thread for speaker and BLE receiving
 
 ## Controller node
 * Get the accelerometer working and output accurate data
