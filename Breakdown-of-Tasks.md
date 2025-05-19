@@ -31,5 +31,6 @@
 ## Ultrasonic node
 * Get the ultrasonic working
 * Broadcast BLE of the pause/play state constantly
+* Implement real-time threads for ultrasonic reading and BLE advertising
 
 
